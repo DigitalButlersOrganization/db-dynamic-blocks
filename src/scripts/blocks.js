@@ -15,7 +15,7 @@ export class Blocks {
 		this.wrapper = options.wrapper;
 		this.blocksData = options.blocksData;
 		this.obstacles = options.obstacles;
-		this.occupancy = options.occupancy || 60;
+		this.occupancy = options.occupancy || 50;
 		this.pixelRatio = Math.min(2, options.pixelRatio);
 		this.sizes = {
 			width: options.sizes.width,
@@ -199,10 +199,14 @@ export class Blocks {
 
 	setAvgBlockSize = () => {
 		let sumBlockSize = 0;
+		
+		const pageZoom = window.innerWidth / document.documentElement.clientWidth;
 
 		for (let index = 0; index < this.blocksData.length; index += 1) {
 			const blockData = this.blocksData[index];
-			sumBlockSize += (blockData.naturalWidth / this.pixelRatio) * (blockData.naturalHeight / this.pixelRatio);
+			const scaledWidth = (blockData.naturalWidth / this.pixelRatio) * pageZoom;
+			const scaledHeight = (blockData.naturalHeight / this.pixelRatio) * pageZoom;
+			sumBlockSize += scaledWidth * scaledHeight;
 		}
 
 		this.avgBlockSize = sumBlockSize / this.blocksData.length;
