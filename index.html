@@ -5,11 +5,71 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <link rel="stylesheet" href="./src/styles/reset.css">
+    <link rel="stylesheet" href="./src/styles/fonts.css">
     <link rel="stylesheet" href="./src/styles/index.css">
 
-    <title>DB Dynamic Blocks</title>
+    <title>Digital Butlers | Dynamic Blocks</title>
   </head>
-  <body>
-    <script type="module" src="/src/main.js"></script>
+  <body style="scrollbar-width: none;">
+    <section class="db-section">
+      <div data-db-role="wrapper" class="db-wrapper">
+        <div class="db-container">
+          <div data-db-role="obstacle" class="db-card">
+            <h1 class="db-heading">Digital Butlers | Dynamic Blocks</h1>
+            <div class="db-buttons">
+              <button class="db-button">Copy for Webflow</button>
+              <a
+                class="db-button"
+                href="https://github.com/DigitalButlersOrganization/db-dynamic-blocks"
+                target="_blank"
+              >See the code</a>
+            </div>
+          </div>
+        </div>
+        <canvas data-db-role="canvas" class="db-canvas"></canvas>
+        <div class="db-invisible">
+          <div
+            data-db-role="block"
+            class="db-block db-block--1"
+          >Easy to Use</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--2"
+          >Customizable</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--3"
+          >Interactive</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--4"
+          >Responsive</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--5"
+          >Fun & Engaging</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--6"
+          >Performance Ready</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--7"
+          >Copy & Paste</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--8"
+          >Reusable Component</div>
+          <div
+            data-db-role="block"
+            class="db-block db-block--9"
+          >Lightweight</div>
+        </div>
+      </div>
+    </section>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.20.0/matter.min.js"></script>
+    <script defer src="https://cdn.digitalbutlers.me/projects/db-dynamic-blocks/index.js"></script>
   </body>
 </html>
