@@ -27,6 +27,7 @@ const initBlocksAnimation = () => {
 				blocksData: blocksData,
 				obstacles: obstacleElements,
 				pixelRatio: window.devicePixelRatio,
+				occupancy: Number(wrapperElement.dataset.dbOccupancy),
 				sizes: {
 					width: wrapperElement.clientWidth,
 					height: wrapperElement.clientHeight,
